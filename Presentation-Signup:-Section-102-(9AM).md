@@ -2,7 +2,7 @@
 
 Every student will have to give an individual 7-10 minute presentation on a website that you feel is interesting, groundbreaking and innovative. You’ll talk about the design, concept, messaging, navigation and usability.
 
-There will be at least 1 student presenting per week, depending on the number of students in the class.
+There will be 1-2 students presenting per week, depending on the number of students in the class.
 
 More instructions and presentation guidelines to follow. Please email me the website you will be presenting on in advance of your presentation.
 
