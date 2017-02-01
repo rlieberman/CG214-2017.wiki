@@ -10,6 +10,18 @@ If you have resources, links or inspiration to add to this page, please email me
 * [Dash by General Assembly - Quick in-browser tutorials for HTML / CSS] (https://dash.generalassemb.ly/)
 * [Code Academy] (https://www.codecademy.com/)
 
+Lynda.com is a great resource and as FIT students, you have free access. Take advantage of this! Their HTML Essential Training and CSS Fundamentals are well-paced, thorough courses that review what we'll cover in class and more.
+
+To access the HTML course, go to the [following link] (https://www.lynda.com/HTML-tutorials/HTML-Essential-Training/170427-2.html) and then login to your account through FIT.
+- In the top right corner, press the 'log in' button.
+- Then you select to log in as part of an organization
+- Type in fitnyc.edu
+- Then use your username and password. 
+- It should revert back to the HTML essential training video. 
+
+You can also access Lynda directly through the MYFIT portal.
+
+
 <hr/>
 
 <h3>HTML AND CSS DOCUMENTATION</h3>
