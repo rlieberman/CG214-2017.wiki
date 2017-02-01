@@ -1,4 +1,4 @@
-# Learning Resources
+# Learning Resources, Tutorials and Inspiration
 
 This page serves as a repository of relevant links and learning resources for this class. Additional tutorials, slides and relevant resources will be posted on weekly class notes. 
 
