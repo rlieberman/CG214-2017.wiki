@@ -14,11 +14,7 @@ Week 1 slides are [here](https://docs.google.com/presentation/d/13kPmJBTSo8ctIZR
 
 1.  Sign up for the course Google group. I’ve sent everyone invite, so all you need to do is accept the invitation in your email. <br/>
 2.  Sign up for a Github account.
-3. Once you have a Github account, sign up for a presentation slot for the semester. 
-  *  To do so, go to the presentation sign up page for your section.
-  *  Click the “Edit” button on the top right. You’ll be brought to the Wiki editing mode.
-  *  Pick a week, and where it says “INSERT YOUR NAME”, add your name there. You do not need to know what website you’re presenting on yet.
-  *  Once you’ve added your name, click the green "Save Page" button at the bottom.
+3.  Sign up for a presentation slot for your section from [this page](https://github.com/rlieberman/CG214-2017/wiki/Presentation-Assignment:-Guidelines-&-Signup).
 4.  Watch [Lynda HTML Essential Training] (https://www.lynda.com/HTML-tutorials/HTML-Essential-Training/170427-2.html) Chapters 2, 4 and 5 .
 5.  Create a single web page that introduces yourself to the class and tells us a bit about who you are. You are welcome to use the index.html in the [Website-Template file](https://github.com/rlieberman/CG214-2017/tree/master/Website-Template) on our course Github to start from. 
   *  Make sure there are structural tags: head, body, p, div and two headers 
