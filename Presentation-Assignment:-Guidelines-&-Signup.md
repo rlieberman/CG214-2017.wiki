@@ -16,3 +16,5 @@ Your website should come from either [The Webby Awards](http://webbyawards.com/w
 <h3>Presentation Signup</h3>
 
 [Section 102 (9AM) Signup](https://docs.google.com/document/d/1hbykXshM9TZA3LDkX3MjZaDy5BFZcG-6NKup8N_HsfU/edit?usp=sharing)
+<br/>
+[Section 103 (11AM) Signup](https://docs.google.com/document/d/1m0cBL3qo8T-eHIgWGAqj1d4NLrstgkjna0His9tA7QA/edit?usp=sharing)
