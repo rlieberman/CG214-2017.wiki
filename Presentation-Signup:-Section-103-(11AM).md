@@ -7,64 +7,78 @@ There will be 1-2 students presenting per week, depending on the number of stude
 More instructions and presentation guidelines to follow. Please email me the website you will be presenting on in advance of your presentation.
 
 <h3>Week 2 - Thursday 2/9</h3>
-**Student Name:**<br/> 
+**Student Name:** INSERT YOUR NAME HERE
+<br/> 
 **Website to present on:**
 
-**Student Name:**<br/>
+**Student Name:** INSERT YOUR NAME HERE
+<br/> 
 **Website to present on:**
 
 <hr/>
 
 <h3>Week 3 - Thursday 2/16</h3>
-**Student Name:**<br/>
+**Student Name:** INSERT YOUR NAME HERE
+<br/> 
 **Website to present on:**
 
-**Student Name:**<br/>
+**Student Name:** INSERT YOUR NAME HERE
+<br/> 
 **Website to present on:**
 
 <hr/>
 
 <h3>Week 4 - Thursday 2/23</h3>
-**Student Name:**<br/>
+**Student Name:** INSERT YOUR NAME HERE
+<br/> 
 **Website to present on:**
 
-**Student Name:**<br/>
+**Student Name:** INSERT YOUR NAME HERE
+<br/> 
 **Website to present on:**
 
 <hr/>
 
 <h3>Week 5 - Thursday 3/2</h3>
-**Student Name:**<br/>
+**Student Name:** INSERT YOUR NAME HERE
+<br/> 
 **Website to present on:**
 
-**Student Name:**<br/>
+**Student Name:** INSERT YOUR NAME HERE
+<br/> 
 **Website to present on:**
 
 <hr/>
 
 <h3>Week 6 - Thursday 3/9</h3>
-**Student Name:**<br/>
+**Student Name:** INSERT YOUR NAME HERE
+<br/> 
 **Website to present on:**
 
-**Student Name:**<br/>
+**Student Name:** INSERT YOUR NAME HERE
+<br/> 
 **Website to present on:**
 
 <hr/>
 
 <h3>Week 7 - Thursday 3/16</h3>
-**Student Name:**<br/>
+**Student Name:** INSERT YOUR NAME HERE
+<br/> 
 **Website to present on:**
 
-**Student Name:**<br/>
+**Student Name:** INSERT YOUR NAME HERE
+<br/> 
 **Website to present on:**
 
 <hr/>
 
 <h3>Week 8 - Thursday 3/23</h3>
-**Student Name:**<br/>
+**Student Name:** INSERT YOUR NAME HERE
+<br/> 
 **Website to present on:**
 
-**Student Name:**<br/>
+**Student Name:** INSERT YOUR NAME HERE
+<br/> 
 **Website to present on:**
 
 <hr/>
@@ -72,50 +86,60 @@ More instructions and presentation guidelines to follow. Please email me the web
 <h3>[Skip over Week 9 - Midterm Project Presentations]</h3>
 
 <h3>Week 10 - Thursday 4/6</h3>
-**Student Name:**<br/> 
+**Student Name:** INSERT YOUR NAME HERE
+<br/> 
 **Website to present on:**
 
-**Student Name:**<br/>
+**Student Name:** INSERT YOUR NAME HERE
+<br/> 
 **Website to present on:**
 
 <hr/>
 
 
 <h3>Week 11 - Thursday 4/20</h3>
-**Student Name:**<br/> 
+**Student Name:** INSERT YOUR NAME HERE
+<br/> 
 **Website to present on:**
 
-**Student Name:**<br/>
+**Student Name:** INSERT YOUR NAME HERE
+<br/> 
 **Website to present on:**
 
 <hr/>
 
 
 <h3>Week 12 - Thursday 4/27</h3>
-**Student Name:**<br/> 
+**Student Name:** INSERT YOUR NAME HERE
+<br/> 
 **Website to present on:**
 
-**Student Name:**<br/>
+**Student Name:** INSERT YOUR NAME HERE
+<br/> 
 **Website to present on:**
 
 <hr/>
 
 
 <h3>Week 13 - Thursday 5/4</h3>
-**Student Name:**<br/> 
+**Student Name:** INSERT YOUR NAME HERE
+<br/> 
 **Website to present on:**
 
-**Student Name:**<br/>
+**Student Name:** INSERT YOUR NAME HERE
+<br/> 
 **Website to present on:**
 
 <hr/>
 
 
 <h3>Week 14 - Thursday 5/11</h3>
-**Student Name:**<br/> 
+**Student Name:** INSERT YOUR NAME HERE
+<br/> 
 **Website to present on:**
 
-**Student Name:**<br/>
+**Student Name:** INSERT YOUR NAME HERE
+<br/> 
 **Website to present on:**
 
 <hr/>
