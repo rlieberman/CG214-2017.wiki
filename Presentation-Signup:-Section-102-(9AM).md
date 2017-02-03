@@ -7,10 +7,7 @@ There will be 1-2 students presenting per week, depending on the number of stude
 More instructions and presentation guidelines to follow. Please email me the website you will be presenting on in advance of your presentation.
 
 <h3>Week 2 - Thursday 2/9</h3>
-**Student Name:**<br/> 
-**Website to present on:**
-
-**Student Name:**<br/>
+**Student Name:** Katherine Hartling <br/> 
 **Website to present on:**
 
 <hr/>
