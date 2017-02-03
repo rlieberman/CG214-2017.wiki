@@ -11,4 +11,8 @@ Your website should come from either [The Webby Awards](http://webbyawards.com/w
 * What is the visual language? Are there large images? Type? Lots of motion?
 * How long did you spend looking at the site? 
 
-<h3>Presentation Signup
+<hr/>
+
+<h3>Presentation Signup</h3>
+
+[Section 102 (9AM) Signup](https://docs.google.com/document/d/1hbykXshM9TZA3LDkX3MjZaDy5BFZcG-6NKup8N_HsfU/edit?usp=sharing)
