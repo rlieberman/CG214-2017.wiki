@@ -24,7 +24,7 @@
      * Two kinds of headers from h1 through h6
      * A div to contain a group of content
      * One list, either an ol or ul
-     * At least one <iframe>
+     * At least one iframe
      * Three img tags -- at least one local (on your computer) and one image from a URL -- make sure the file structure is right
      * One <figure> tag (an image plus caption)
      * One tag we have not yet learned in class (use W3 Schools)
