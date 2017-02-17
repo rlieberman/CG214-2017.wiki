@@ -34,6 +34,8 @@
 3. Upload your first and second week homework to your Github (see slides for reference) <b>by Wednesday at 6PM.</b>
  * Make a folder for Week 1 and a folder for Week 2. Post your index file, and any associated images to your Github page, in the proper file structure.
  * Email me a link to your Github account once homework is posted.
+
 4. If you have not already, sign up for a presentation slot for your section from [this page](https://github.com/rlieberman/CG214-2017/wiki/Presentation-Assignment:-Guidelines-&-Signup).
+
 6.  [OPTIONAL] If you feel you need more technical review, review the slides from last week and [read these notes](http://coloringchaos.github.io/web-spring-16/html-notes) or [these notes](https://github.com/processing/p5.js/wiki/Intro-to-HTML-and-CSS) on HTML.
 
