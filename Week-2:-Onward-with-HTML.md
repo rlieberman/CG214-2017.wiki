@@ -13,10 +13,11 @@
 # Homework Assignment
 
 1.  Read Chapters 5, 8 and 9 of Jon Duckett “HTML & CSS.” You can [download the book as a PDF here.](http://wtf.tw/ref/duckett.pdf)<br/>
-2.  PART A: Make a single page website as a response to <b>one of the following subject prompts:</b> 
- *  Tell us about an artist or person who is most influential to you creatively  
- * Create a portrait of your neighborhood 
- * Pick a topic you know nothing about on Wikipedia and tell us about it in a new way 
+2.  Make a single page website using the tags we learned in class, according to the following guidelines:
+ * <b>Your site should be a response to one of the following subject prompts:</b>
+     * Tell us about an artist or person who is most influential to you creatively  
+     * Create a portrait of your neighborhood 
+     * Pick a topic you know nothing about on Wikipedia and tell us about it in a new way 
 3. PART B: For your single page site, regardless of what prompt you choose, you must include all the following tags:
 
 You are welcome to use the index.html in the [Website-Template file](https://github.com/rlieberman/CG214-2017/tree/master/Website-Template) on our course Github to start from. 
