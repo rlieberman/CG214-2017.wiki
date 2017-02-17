@@ -37,5 +37,8 @@
 
 4. If you have not already, sign up for a presentation slot for your section from [this page](https://github.com/rlieberman/CG214-2017/wiki/Presentation-Assignment:-Guidelines-&-Signup).
 
-6.  [OPTIONAL] If you feel you need more technical review, review the slides from last week and [read these notes](http://coloringchaos.github.io/web-spring-16/html-notes) or [these notes](https://github.com/processing/p5.js/wiki/Intro-to-HTML-and-CSS) on HTML.
+6.  <b>[OPTIONAL]</b> If you feel you need more technical review, review the following:
+ * Slides and examples from this past week (in the Week 2 folder)
+ * Lynda.com HTML Essential Training, Chapters 1, 3 and 6
+ * [Read these notes](http://coloringchaos.github.io/web-spring-16/html-notes) or [these notes](https://github.com/processing/p5.js/wiki/Intro-to-HTML-and-CSS) on HTML
 
