@@ -41,6 +41,6 @@
  * Slides and examples from this past week (in the Week 2 folder)
  * [Lynda HTML Essential Training] (https://www.lynda.com/HTML-tutorials/HTML-Essential-Training/170427-2.html), Chapters 1, 3 and 6
  * [Read these notes](http://coloringchaos.github.io/web-spring-16/html-notes) or [these notes](https://github.com/processing/p5.js/wiki/Intro-to-HTML-and-CSS) on HTML
-* If you want to get inspired and read about web design trends for 2017, [take a look at this](https://www.dropbox.com/s/ekwedwusd9kur9g/uxpin_web_design_book_of_trends_2017.pdf?dl=0).
+ * If you want to get inspired and read about web design trends for 2017, [take a look at this](https://www.dropbox.com/s/ekwedwusd9kur9g/uxpin_web_design_book_of_trends_2017.pdf?dl=0).
 
 
