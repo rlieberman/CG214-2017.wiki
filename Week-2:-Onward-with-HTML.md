@@ -2,11 +2,11 @@
 
 <h3>Topics Covered</h3>
 
-* Introductions 
-* Class Overview and Syllabus Review
-* Intro to the Web
-* Exercise: Website Structure
-* Intro to HTML
+* Intro to Brackets
+* Intro to Github
+* Additional HTML Tags
+* File Structure and Website Boilerplate
+* HTML Images and Iframes
 
 [Week 2 slides are here](https://docs.google.com/presentation/d/1-15fXhQNuU2kInA0irCcsFhxQN30D5DN_NAiSBtbrAY/edit?usp=sharing).
 
