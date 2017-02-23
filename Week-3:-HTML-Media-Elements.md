@@ -11,12 +11,15 @@
 * Multiple HTML Pages
 * Recap: Uploading to Github
 
+
 <h3>Week 3 Slides</h3>
 [Week 3 slides are here](https://docs.google.com/presentation/d/1dpM4DMXsRkZzFvofit6Vt4dyIGME3AEM4hjB9UvVqNs/edit?usp=sharing).
 
 # Homework Assignment
 
-1.  Read Chapters 5, 8 and 9 of Jon Duckett “HTML & CSS.” You can [download the book as a PDF here.](http://wtf.tw/ref/duckett.pdf)<br/>
+1.  Read the following
+  * Chapters 6, 7 and 8 of Jon Duckett “HTML & CSS." You can [download the book as a PDF here.](http://wtf.tw/ref/duckett.pdf)<br/>
+  * This article on file structure: http://www.htmlquick.com/tutorials/organizing-website.html 
 2.  Make a single page website using the tags we learned in class, according to the following guidelines:
  * <b>Part A - Your site should be a response to one of the following subject prompts:</b>
      * Tell us about an artist or person who is most influential to you creatively  
