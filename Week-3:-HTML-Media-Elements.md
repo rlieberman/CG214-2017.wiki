@@ -19,16 +19,21 @@
 
 1.  Read the following
   * Chapters 6, 7 and 8 of Jon Duckett “HTML & CSS." You can [download the book as a PDF here.](http://wtf.tw/ref/duckett.pdf)<br/>
-  * This article on file structure: http://www.htmlquick.com/tutorials/organizing-website.html 
+  * This article on file structure: http://www.htmlquick.com/tutorials/organizing-website.html <br/>
+<br/>
 2.  Browse the following links for inspiration and pick your favorite website from what’s posted there. Come prepared to discuss your choice in class and why you like it:
   * [https://www.chromeexperiments.com/](https://www.chromeexperiments.com/)
   * [http://aaf.nyc/](http://aaf.nyc/)
-4. If you have not already, sign up for a presentation slot for your section from [this page](https://github.com/rlieberman/CG214-2017/wiki/Presentation-Assignment:-Guidelines-&-Signup).
+3. Building on the same web page from last week, add the following:
+  * A second HTML page. For the second page, you can add additional content and link it in your file.
+  * A google map as an iframe.
+  * An audio element. You can find something online, or record your own audio with your phone.
+  * A video that relates to the content of your site. Video must be locally on your page, and linked appropriately. The video should relate to the content of your site. 
+  * An HTML table or nav element for your page (which you can use to link your second page if you choose)
+  * Be sure to include one additional comment
 
-5.  <b>[OPTIONAL]</b> If you feel you need more technical review, review the following:
- * Slides and examples from this past week (in the Week 2 folder)
- * [Lynda HTML Essential Training] (https://www.lynda.com/HTML-tutorials/HTML-Essential-Training/170427-2.html), Chapters 1, 3 and 6
- * [Read these notes](http://coloringchaos.github.io/web-spring-16/html-notes) or [these notes](https://github.com/processing/p5.js/wiki/Intro-to-HTML-and-CSS) on HTML
- * If you want to get inspired and read about web design trends for 2017, [take a look at this](https://www.dropbox.com/s/ekwedwusd9kur9g/uxpin_web_design_book_of_trends_2017.pdf?dl=0).
+4. Upload your page to Github by Wednesday at 6PM.
+  * Create a “Week03” folder on Github. Post your index file, new second page, and all media files in the proper file structure in that folder.
+  * If you’re feeling adventurous, try making that folder a Github page using what we learned in class. Email me the URL.
 
-
+5.  <b>[OPTIONAL]</b> 
