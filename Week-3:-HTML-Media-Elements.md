@@ -32,8 +32,8 @@
   * An HTML table or nav element for your page (which you can use to link your second page if you choose)
   * Be sure to include one additional comment
 
-4. Upload your page to Github by Wednesday at 6PM.
+4. Upload your page to Github <b>by Wednesday at 6PM.</b>
   * Create a “Week03” folder on Github. Post your index file, new second page, and all media files in the proper file structure in that folder.
   * If you’re feeling adventurous, try making that folder a Github page using what we learned in class. Email me the URL.
 
-5.  <b>[OPTIONAL]</b> 
+5.  <b>[OPTIONAL]</b> If you feel like you need more technical review, do the [HTML tutorials on Codeacademy](https://www.codecademy.com/learn/web).
