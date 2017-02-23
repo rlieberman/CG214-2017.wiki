@@ -11,7 +11,8 @@
 * Multiple HTML Pages
 * Recap: Uploading to Github
 
-[Week 2 slides are here](https://docs.google.com/presentation/d/1-15fXhQNuU2kInA0irCcsFhxQN30D5DN_NAiSBtbrAY/edit?usp=sharing).
+<h3>Week 3 Slides</h3>
+[Week 3 slides are here](https://docs.google.com/presentation/d/1dpM4DMXsRkZzFvofit6Vt4dyIGME3AEM4hjB9UvVqNs/edit?usp=sharing).
 
 # Homework Assignment
 
