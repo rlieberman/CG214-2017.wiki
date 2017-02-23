@@ -20,28 +20,9 @@
 1.  Read the following
   * Chapters 6, 7 and 8 of Jon Duckett “HTML & CSS." You can [download the book as a PDF here.](http://wtf.tw/ref/duckett.pdf)<br/>
   * This article on file structure: http://www.htmlquick.com/tutorials/organizing-website.html 
-2.  Make a single page website using the tags we learned in class, according to the following guidelines:
- * <b>Part A - Your site should be a response to one of the following subject prompts:</b>
-     * Tell us about an artist or person who is most influential to you creatively  
-     * Create a portrait of your neighborhood 
-     * Pick a topic you know nothing about on Wikipedia and tell us about it in a new way 
- * <b>Part B - Regardless of what prompt you choose, you must include all the following tags:</b>
-     * Links <a>
-     * Paragraphs <p>
-     * Two kinds of headers from h1 through h6
-     * A div to contain a group of content
-     * One list, either an ol or ul
-     * At least one iframe
-     * Three img tags -- at least one local (on your computer) and one image from a URL -- make sure the file structure is right
-     * One <figure> tag (an image plus caption)
-     * One tag we have not yet learned in class (use W3 Schools)
-     * Be sure to include one comment
-     * You are welcome to use the index.html in the [Website-Template file](https://github.com/rlieberman/CG214-2017/tree/master/Website-Template) on our course Github to start from. 
- 
-3. Upload your first and second week homework to your Github (see slides for reference) <b>by Wednesday at 6PM.</b>
- * Make a folder for Week 1 and a folder for Week 2. Post your index file, and any associated images to your Github page, in the proper file structure.
- * Email me a link to your Github account once homework is posted.
-
+2.  Browse the following links for inspiration and pick your favorite website from what’s posted there. Come prepared to discuss your choice in class and why you like it:
+  * [https://www.chromeexperiments.com/](https://www.chromeexperiments.com/)
+  * [http://aaf.nyc/](http://aaf.nyc/)
 4. If you have not already, sign up for a presentation slot for your section from [this page](https://github.com/rlieberman/CG214-2017/wiki/Presentation-Assignment:-Guidelines-&-Signup).
 
 5.  <b>[OPTIONAL]</b> If you feel you need more technical review, review the following:
