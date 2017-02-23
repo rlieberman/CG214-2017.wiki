@@ -1,12 +1,15 @@
-# Week 2: In-Class 
+# Week 3: In-Class 
 
 <h3>Topics Covered</h3>
 
-* Intro to Brackets
-* Intro to Github
-* Additional HTML Tags
-* File Structure and Website Boilerplate
-* HTML Images and Iframes
+* Recap: File Structure
+* HTML Media Elements
+  * iframes
+  * Video
+  * Audio
+* HTML Tables
+* Multiple HTML Pages
+* Recap: Uploading to Github
 
 [Week 2 slides are here](https://docs.google.com/presentation/d/1-15fXhQNuU2kInA0irCcsFhxQN30D5DN_NAiSBtbrAY/edit?usp=sharing).
 
