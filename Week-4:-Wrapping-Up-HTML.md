@@ -36,7 +36,6 @@
   * Post your index file and all media files in the proper file structure to Github as a “Week04” folder. 
   * If you’re feeling adventurous, try to make it into a Github page, and email me the URL.
 
-4. Read the following short article in preparation for CSS: 
- * [https://helpx.adobe.com/dreamweaver/how-to/understanding-css.html](https://helpx.adobe.com/dreamweaver/how-to/understanding-css.html)
+4. Read the following short article in preparation for CSS: [https://helpx.adobe.com/dreamweaver/how-to/understanding-css.html](https://helpx.adobe.com/dreamweaver/how-to/understanding-css.html)
 
 5.  <b>[OPTIONAL]</b> If you feel like you need more technical review, do the [HTML tutorials on Codeacademy](https://www.codecademy.com/learn/web).
