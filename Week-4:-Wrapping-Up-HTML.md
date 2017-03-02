@@ -15,18 +15,17 @@
 <h3>Week 4 Slides & Examples</h3>
 * [Week 4 slides are here](https://docs.google.com/a/fitnyc.edu/presentation/d/16yucrokDZ8sKuIcNgW94T6DdCrKObM0kkejGXSD2d64/edit?usp=sharing).
 * Code example for week 4 is available on the main site or through the following links:
-  *  [Example from 9AM section] (https://github.com/rlieberman/CG214-2017/tree/master/Week03).
-  *  [Example from 11AM section] (https://github.com/rlieberman/CG214-2017/tree/master/Week03).
+  *  [Example from 9AM section] (https://github.com/rlieberman/CG214-2017/tree/master/Week04).
+  *  [Example from 11AM section] (https://github.com/rlieberman/CG214-2017/tree/master/Week04-103).
 
 # Homework Assignment
 
-1.  Read the following
-  * Chapters 6, 7 and 8 of Jon Duckett “HTML & CSS." You can [download the book as a PDF here.](http://wtf.tw/ref/duckett.pdf)<br/>
-  * This article on file structure: http://www.htmlquick.com/tutorials/organizing-website.html <br/>
-<br/>
-2.  Browse the following links for inspiration and pick your favorite website from what’s posted there. Come prepared to discuss your choice in class and why you like it:
+1.  If you haven’t yet, pick your favorite web experience from one of the following links (the one you choose from last week). You’re going to create a short response to it as an HTML page.
   * [https://www.chromeexperiments.com/](https://www.chromeexperiments.com/)
   * [http://aaf.nyc/](http://aaf.nyc/)
+
+2.  Post your response to the website as a single-page website.  Remember, this is your last chance to practice just HTML before we move onto CSS! Here are some suggestions but feel free to get creative with it:
+
 3. Building on the same web page from last week, add the following:
   * A second HTML page. For the second page, you can add additional content and link it in your file.
   * A google map as an iframe.
