@@ -13,8 +13,10 @@
 
 
 <h3>Week 4 Slides & Examples</h3>
-* [Week 4 slides are here](https://docs.google.com/presentation/d/1dpM4DMXsRkZzFvofit6Vt4dyIGME3AEM4hjB9UvVqNs/edit?usp=sharing).
-* Code example for week 3 is available on the main site or [through this link](https://github.com/rlieberman/CG214-2017/tree/master/Week03).
+* [Week 4 slides are here](https://docs.google.com/a/fitnyc.edu/presentation/d/16yucrokDZ8sKuIcNgW94T6DdCrKObM0kkejGXSD2d64/edit?usp=sharing).
+* Code example for week 4 is available on the main site or through the following links:
+  *  [Example from 9AM section] (https://github.com/rlieberman/CG214-2017/tree/master/Week03).
+  *  [Example from 11AM section] (https://github.com/rlieberman/CG214-2017/tree/master/Week03).
 
 # Homework Assignment
 
