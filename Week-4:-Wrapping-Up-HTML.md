@@ -25,7 +25,7 @@
   * [http://aaf.nyc/](http://aaf.nyc/)
 
 2.  Post your response to the website as a single-page website.  Remember, this is your last chance to practice just HTML before we move onto CSS! Here are some suggestions but feel free to get creative with it:
-  *  You must use a minimum of 6 HTML elements, and one of those must be a <form> element that we learned this week
+  *  <b>You must use a minimum of 6 HTML elements, and one of those must be a <form> element that we learned this week</b>
   *  You can use the paragraph element or the list element to describe what you like about the web experience
   *  You can post screenshots of the website as an img tag (or if you’re feeling adventurous, post a screenshot of the source code!)
   *  You can find a GIF or a video that reminds you of the website and post it as an <img> or a <video>
