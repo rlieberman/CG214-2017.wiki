@@ -25,17 +25,18 @@
   * [http://aaf.nyc/](http://aaf.nyc/)
 
 2.  Post your response to the website as a single-page website.  Remember, this is your last chance to practice just HTML before we move onto CSS! Here are some suggestions but feel free to get creative with it:
+  *  You must use a minimum of 6 HTML elements, and one of those must be a <form> element that we learned this week
+  *  You can use the <p> element or the <ul> element to describe what you like about the web experience
+  *  You can post screenshots of the website as an <img> tag (or if you’re feeling adventurous, post a screenshot of the source code!)
+  *  You can find a GIF or a video that reminds you of the website and post it as an <img> or a <video>
+  *  You can add some music that reminds you of the website with an <audio> tag
+  *  You can try to take an <iframe> of the website and add it, though this may not work in a lot of cases
 
-3. Building on the same web page from last week, add the following:
-  * A second HTML page. For the second page, you can add additional content and link it in your file.
-  * A google map as an iframe.
-  * An audio element. You can find something online, or record your own audio with your phone.
-  * A video that relates to the content of your site. Video must be locally on your page, and linked appropriately. The video should relate to the content of your site. 
-  * An HTML table or nav element for your page (which you can use to link your second page if you choose)
-  * Be sure to include one additional comment
+3. Upload your page to Github <b>by Wednesday at 6PM.</b>
+  * Post your index file and all media files in the proper file structure to Github as a “Week04” folder. 
+  * If you’re feeling adventurous, try to make it into a Github page, and email me the URL.
 
-4. Upload your page to Github <b>by Wednesday at 6PM.</b>
-  * Create a “Week03” folder on Github. Post your index file, new second page, and all media files in the proper file structure in that folder.
-  * If you’re feeling adventurous, try making that folder a Github page using what we learned in class. Email me the URL.
+4. Read the following short article in preparation for CSS: 
+ * [https://helpx.adobe.com/dreamweaver/how-to/understanding-css.html](https://helpx.adobe.com/dreamweaver/how-to/understanding-css.html)
 
 5.  <b>[OPTIONAL]</b> If you feel like you need more technical review, do the [HTML tutorials on Codeacademy](https://www.codecademy.com/learn/web).
