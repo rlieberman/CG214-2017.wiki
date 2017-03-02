@@ -2,14 +2,14 @@
 
 <h3>Topics Covered</h3>
 
-* Recap: File Structure
-* HTML Media Elements
-  * iframes
-  * Video
-  * Audio
-* HTML Tables
-* Multiple HTML Pages
+* HTML Forms and Inputs
+   * Text Inputs
+   * Choice Inputs
+   * Buttons
+* Recap: Linking Multiple Pages
 * Recap: Uploading to Github
+* Github Pages & Troubleshooting
+* Intro to Chrome Developer Tools
 
 
 <h3>Week 4 Slides & Examples</h3>
