@@ -26,11 +26,11 @@
 
 2.  Post your response to the website as a single-page website.  Remember, this is your last chance to practice just HTML before we move onto CSS! Here are some suggestions but feel free to get creative with it:
   *  You must use a minimum of 6 HTML elements, and one of those must be a <form> element that we learned this week
-  *  You can use the <p> element or the <ul> element to describe what you like about the web experience
-  *  You can post screenshots of the website as an <img> tag (or if you’re feeling adventurous, post a screenshot of the source code!)
+  *  You can use the paragraph element or the list element to describe what you like about the web experience
+  *  You can post screenshots of the website as an img tag (or if you’re feeling adventurous, post a screenshot of the source code!)
   *  You can find a GIF or a video that reminds you of the website and post it as an <img> or a <video>
   *  You can add some music that reminds you of the website with an <audio> tag
-  *  You can try to take an <iframe> of the website and add it, though this may not work in a lot of cases
+  *  You can try to take an iframe of the website and add it, though this may not work in a lot of cases
 
 3. Upload your page to Github <b>by Wednesday at 6PM.</b>
   * Post your index file and all media files in the proper file structure to Github as a “Week04” folder. 
