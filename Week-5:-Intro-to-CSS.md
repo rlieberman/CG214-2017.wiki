@@ -5,6 +5,13 @@
 * What is CSS?
 * Where do we put our CSS? Internal vs. External
 * CSS Selectors and Syntax
+* CSS Properties
+  * background-color
+  * border
+  * text-align
+  * font-size
+  * font-family
+  * color
 * More on Selectors: Classes and IDs
 * Design Topic: Wireframes
 * Intro to Midterm Project
@@ -35,7 +42,8 @@
  *  Create a new folder called Week5.
  *  Copy over your files from last week into that folder
  *  Create a new CSS file and link it in the head of your HTML, following the instructions
- *  Use at least 3 selectors in your homework. For example, you can change the background color of the page, make text a different color, add a border around some sections. Feel free to experiment
+ *  Use at least 3 selectors in your homework that target specific HTML elements on your page. 
+ *  Use some of the properties we learned in class (linked above in "topics covered") or others that you find in the documentation. For example, you can change the background color of the page, make text a different color, add a border around some sections. 
 
 
-4. Read the following short article in preparation for CSS: [https://helpx.adobe.com/dreamweaver/how-to/understanding-css.html](https://helpx.adobe.com/dreamweaver/how-to/understanding-css.html)
+4. Post your index file and all media files in the proper file structure to Github as a “Week05” folder. Try to make it into a Github page, and email me the URL.
