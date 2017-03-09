@@ -17,7 +17,7 @@
 
 
 <h3>Links & References from this week</h3>
-* [CSS Zen Garden]
+* [CSS Zen Garden](http://www.csszengarden.com/)
 * [CSS Properties](https://www.w3schools.com/cssref/)
 * [More CSS Properties](http://www.htmldog.com/references/css/properties/)
 
