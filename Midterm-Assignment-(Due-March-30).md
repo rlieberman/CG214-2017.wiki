@@ -1,0 +1,7 @@
+Your midterm project will be a multi-page (at least 3) website <b>responding to one of the following assignment prompts:</b>
+
+1. A conceptual, interactive self portrait. Make a digital interpretation of a portrait that has come before you, from painting to photography. This project is not intended to be a portfolio but some kind of creative representation of yourself and who you are that cannot be experienced in another way. 
+2. A piece of hypertext narrative or art, similar to one of these examples https://rhizome.org/art/artbase/collections/collection-hypertext/
+3. Invent a fictional or futuristic product (a machine that could record your dreams, a sneaker that plays music, get creative!) and create a product website for it. Look here for some inspiration http://www.webdesign-inspiration.com/web-designs/type/product
+
+There will be a set of additional technical requirements you must meet for this assignment, to be reviewed next week. 
