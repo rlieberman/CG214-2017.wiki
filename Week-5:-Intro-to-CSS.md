@@ -24,17 +24,12 @@
 
 # Homework Assignment
 
-1.  If you haven’t yet, pick your favorite web experience from one of the following links (the one you choose from last week). You’re going to create a short response to it as an HTML page.
-  * [https://www.chromeexperiments.com/](https://www.chromeexperiments.com/)
-  * [http://aaf.nyc/](http://aaf.nyc/)
+1.  Come up with a concept for your midterm assignment (based on the prompts on the previous page) and email me the following before next class:
+  *  A substantial paragraph on what you are planning to make for the assignment. This can include a short description, links to references or things that inspired you, etc. 
+  *  A wireframe of your project (at least one page of it), either hand drawn or done some other way that you prefer (Photoshop, etc.) It should illustrate the kinds of content you’re thinking about. If you prefer to make multiple screens and make it more like a storyboard, that’s fine too.
 
-2.  Post your response to the website as a single-page website.  Remember, this is your last chance to practice just HTML before we move onto CSS! Here are some suggestions but feel free to get creative with it:
-  *  <b>You must use a minimum of 6 HTML elements, and one of those must be a <form> element that we learned this week</b>
-  *  You can use the paragraph element or the list element to describe what you like about the web experience
-  *  You can post screenshots of the website as an img tag (or if you’re feeling adventurous, post a screenshot of the source code!)
-  *  You can find a GIF or a video that reminds you of the website and post it as an <img> or a <video>
-  *  You can add some music that reminds you of the website with an <audio> tag
-  *  You can try to take an iframe of the website and add it, though this may not work in a lot of cases
+
+2.  Watch [Chapters 1 and 2 of CSS Core Concepts](https://www.lynda.com/Web-Interactive-CSS-tutorials/CSS-Core-Concepts/80435-2.html?srchtrk=index%3a9%0alinktypeid%3a2%0aq%3acss%0apage%3a1%0as%3arelevance%0asa%3atrue%0aproducttypeid%3a2) on Lynda.com AND [read this short post about Classes and IDs](https://css-tricks.com/the-difference-between-id-and-class/).
 
 3. Upload your page to Github <b>by Wednesday at 6PM.</b>
   * Post your index file and all media files in the proper file structure to Github as a “Week04” folder. 
