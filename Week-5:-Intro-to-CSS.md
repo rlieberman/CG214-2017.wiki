@@ -31,10 +31,11 @@
 
 2.  Watch [Chapters 1 and 2 of CSS Core Concepts](https://www.lynda.com/Web-Interactive-CSS-tutorials/CSS-Core-Concepts/80435-2.html?srchtrk=index%3a9%0alinktypeid%3a2%0aq%3acss%0apage%3a1%0as%3arelevance%0asa%3atrue%0aproducttypeid%3a2) on Lynda.com AND [read this short post about Classes and IDs](https://css-tricks.com/the-difference-between-id-and-class/).
 
-3. Upload your page to Github <b>by Wednesday at 6PM.</b>
-  * Post your index file and all media files in the proper file structure to Github as a “Week04” folder. 
-  * If you’re feeling adventurous, try to make it into a Github page, and email me the URL.
+3. You’re going to apply some CSS to your homework from last week as follows:
+ *  Create a new folder called Week5.
+ *  Copy over your files from last week into that folder
+ *  Create a new CSS file and link it in the head of your HTML, following the instructions
+ *  Use at least 3 selectors in your homework. For example, you can change the background color of the page, make text a different color, add a border around some sections. Feel free to experiment
+
 
 4. Read the following short article in preparation for CSS: [https://helpx.adobe.com/dreamweaver/how-to/understanding-css.html](https://helpx.adobe.com/dreamweaver/how-to/understanding-css.html)
-
-5.  <b>[OPTIONAL]</b> If you feel like you need more technical review, do the [HTML tutorials on Codeacademy](https://www.codecademy.com/learn/web).
