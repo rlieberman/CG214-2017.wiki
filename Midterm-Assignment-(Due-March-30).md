@@ -2,10 +2,11 @@ Your midterm project will be a multi-page (at least 3) website <b>responding to 
 
 1. A conceptual, interactive self portrait. Make a digital interpretation of a portrait that has come before you, from painting to photography. This project is intended to be a creative representation of yourself and who you are that cannot be experienced in a static format such as a photograph or a painting.
 
-2. A piece of hypertext narrative or art, in the vain of one of thee examples below:
+2. A piece of hypertext narrative or art, in the vain of one of thee examples below. Please draw on these for inspiration and structure, but avoid the early 90s web design style!
   * [Rhizome Hypertext Archive](https://rhizome.org/art/artbase/collections/collection-hypertext/)
   * [My Boyfriend Came Back from the War](http://www.teleportacia.org/war/)
   * [My Body, A Wunderkammer](http://collection.eliterature.org/1/works/jackson__my_body_a_wunderkammer.html)
+  * [More from Rhizome](http://classic.rhizome.org/artbase/collections/2/)
 
 3. Invent a fictional or futuristic product (a machine that could record your dreams, a sneaker that plays music, get creative!) and create a product website for it. 
   * Look here for some inspiration http://www.webdesign-inspiration.com/web-designs/type/product
