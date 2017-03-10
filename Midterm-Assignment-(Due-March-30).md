@@ -1,6 +1,8 @@
 Your midterm project will be a multi-page (at least 3) website <b>responding to one of the following assignment prompts:</b>
 
 1. A conceptual, interactive self portrait. Make a digital interpretation of a portrait that has come before you, from painting to photography. This project is intended to be a creative representation of yourself and who you are that cannot be experienced in a static format such as a photograph or a painting.
+  * [Self Portrait in GIFs] (https://www.behance.net/gallery/22834199/ANXIETY-SELF-PORTRAIT-GIFs)
+  * [Emoji Biography](http://jezebel.com/a-remarkably-accurate-emoji-biography-of-miley-cyrus-1463253355)
 
 2. A piece of hypertext narrative or art, in the vain of one of thee examples below. Please draw on these for inspiration and structure, but avoid the early 90s web design style!
   * [Rhizome Hypertext Archive](https://rhizome.org/art/artbase/collections/collection-hypertext/)
