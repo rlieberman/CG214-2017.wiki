@@ -9,7 +9,9 @@ Your midterm project will be a multi-page (at least 3) website <b>responding to 
   * [More from Rhizome](http://classic.rhizome.org/artbase/collections/2/)
 
 3. Invent a fictional or futuristic product (a machine that could record your dreams, a sneaker that plays music, get creative!) and create a product website for it. 
-  * Look here for some inspiration http://www.webdesign-inspiration.com/web-designs/type/product
+  * [Product site inspiration](http://www.webdesign-inspiration.com/web-designs/type/product)
+  * [Apple.com](apple.com) - the ultimate product site
+  * [Sci fi products that came true](https://www.buzzfeed.com/kasiagalazka/science-fiction-things-that-actually-exist-now?utm_term=.cxlvYNMLo#.ddaVWEx7N)
 
 There will be a set of additional technical requirements you must meet for this assignment, to be reviewed next week. 
 
