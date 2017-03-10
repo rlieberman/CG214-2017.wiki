@@ -20,6 +20,7 @@ Your midterm project will be a multi-page (at least 3) website <b>responding to 
   * [Product site inspiration](http://www.webdesign-inspiration.com/web-designs/type/product)
   * [Apple.com](apple.com) - the ultimate product site
   * [Sci fi products that came true](https://www.buzzfeed.com/kasiagalazka/science-fiction-things-that-actually-exist-now?utm_term=.cxlvYNMLo#.ddaVWEx7N)
+  * [Food Hybrids](https://www.finedininglovers.com/stories/food-mash-ups/)
 
 There will be a set of additional technical requirements you must meet for this assignment, to be reviewed next week. 
 
