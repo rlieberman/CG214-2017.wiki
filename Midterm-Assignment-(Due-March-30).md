@@ -16,7 +16,7 @@ Your midterm project will be a multi-page (at least 3) website <b>responding to 
   * [My Body, A Wunderkammer](http://collection.eliterature.org/1/works/jackson__my_body_a_wunderkammer.html)
   * [More from Rhizome](http://classic.rhizome.org/artbase/collections/2/)
 
-3. Invent a fictional or futuristic product (a machine that could record your dreams, a sneaker that plays music, get creative!) and create a product website for it. 
+3. Invent a fictional or futuristic product (a machine that could record your dreams, a sneaker that plays music, the next food trend like cronuts or fried candy bars, get creative!) and create a product website for it. 
   * [Product site inspiration](http://www.webdesign-inspiration.com/web-designs/type/product)
   * [Apple.com](apple.com) - the ultimate product site
   * [Sci fi products that came true](https://www.buzzfeed.com/kasiagalazka/science-fiction-things-that-actually-exist-now?utm_term=.cxlvYNMLo#.ddaVWEx7N)
