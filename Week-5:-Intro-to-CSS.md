@@ -20,9 +20,7 @@
 <h3>Week 5 Slides & Examples</h3>
 
 * [Week 5 slides are here](https://docs.google.com/presentation/d/1IeEDLOYuNdCKa0Qq8Ze8PAJzcaZHZva0yQHFxsGwvxU/edit?usp=sharing).
-* Code example for week 5 is available on the main site or through the following links:
-
-  *  [Intro to CSS example] (https://github.com/rlieberman/CG214-2017/tree/master/Week05-Class).
+* Code example for week 5 is available on the main site or through the following links: [Intro to CSS example] (https://github.com/rlieberman/CG214-2017/tree/master/Week05-Class).
 
 
 <h3>Links & References from this week</h3>
