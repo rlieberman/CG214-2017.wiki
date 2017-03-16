@@ -1,12 +1,13 @@
 Your midterm project will be a multi-page (at least 3) website <b>responding to one of the following assignment prompts:</b>
 
 1. A conceptual, interactive self portrait. It can be a digital interpretation of a portrait that has come before you, from painting to photography, or a new kind of internet-based portrait. This project is intended to be a creative representation of yourself and who you are that cannot be experienced in a static format such as a photograph or a painting. Some ideas and places to start are below.
+
   * A self portrait created entirely in animated GIFs or Emojis
   * An autobiography timeline through your life using multiple pages
   * A portrait of you in the form of an encyclopedia, think the Wikipedia or [Encyclopedia Britannica](https://en.wikipedia.org/wiki/Encyclop%C3%A6dia_Britannica) of you
   * A portrait made up of other images or things people have said about you (can be words, audio, drawings)
   * A [Dada-inspired collage](https://s-media-cache-ak0.pinimg.com/564x/2b/c0/a3/2bc0a326d370378e4a803b6039fa9e2b.jpg) or [Cubist Representation](http://www.dallasartnews.com/wp-content/uploads/2009/07/meadows_diego_3.jpg) as a website
-  * [GIF portrait animations] (https://www.behance.net/gallery/22834199/ANXIETY-SELF-PORTRAIT-GIFs)
+  * [GIF portrait animations](https://www.behance.net/gallery/22834199/ANXIETY-SELF-PORTRAIT-GIFs)
   * [Emoji Biography](http://jezebel.com/a-remarkably-accurate-emoji-biography-of-miley-cyrus-1463253355)
   * GET CREATIVE!
 
