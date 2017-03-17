@@ -2,25 +2,21 @@
 
 <h3>Topics Covered</h3>
 
-* What is CSS?
-* Where do we put our CSS? Internal vs. External
-* CSS Selectors and Syntax
-* CSS Properties
-  * background-color
-  * border
-  * text-align
-  * font-size
-  * font-family
-  * color
+* CSS Color
+* Design Topic: Typography
+* CSS Text & Fonts
+   * Text Properties
+   * Custom Fonts
+   * Hover States
 * More on Selectors: Classes and IDs
-* Design Topic: Wireframes
-* Intro to Midterm Project
+* Homework Assignment & Midterm Rubric
 
 
-<h3>Week 5 Slides & Examples</h3>
 
-* [Week 5 slides are here](https://docs.google.com/presentation/d/1IeEDLOYuNdCKa0Qq8Ze8PAJzcaZHZva0yQHFxsGwvxU/edit?usp=sharing).
-* Code example for week 5 is available on the main site or through the following links: [Intro to CSS example] (https://github.com/rlieberman/CG214-2017/tree/master/Week05-Class).
+<h3>Week 6 Slides & Examples</h3>
+
+* [Week 6 slides are here](https://docs.google.com/presentation/d/10J5_a7ylgNg-XxLZEn9ALxFZTldwEvAtWgDHclkZw3g/edit?usp=sharing).
+* Code examples for Week 6 are available on the main site in the folders labeled with "Week06"
 
 
 <h3>Links & References from this week</h3>
