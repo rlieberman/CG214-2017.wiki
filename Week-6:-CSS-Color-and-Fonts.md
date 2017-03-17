@@ -31,7 +31,7 @@
 
 # Homework Assignment
 
-1. Work on your midterm assignment, which is due and must be presented on March 30 in class. No need to post your homework for this week.
+1. **Work on your midterm assignment, which is due and must be presented on March 30 in class.** No need to post your homework for this week.
    *  If you haven’t come up with a concept yet, please email me one so I can approve it and provide comments and guidance on what you want to make. It’s also a good idea to make a sketch before you begin coding.
    *  A good place to be this week is to gather all your content, write your HTML and begin implementing colors and fonts in your CSS using what we learned this week.
    *  CSS Layout (next week’s topic) is more challenging, so leave time for that.
