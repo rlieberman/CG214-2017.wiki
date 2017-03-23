@@ -16,7 +16,10 @@
 <h3>Week 7 Slides & Examples</h3>
 
 * [Week 7 slides are here](https://docs.google.com/a/fitnyc.edu/presentation/d/1dQUZncDhGY6_L1f8Y8-hOdECkeyyRxbnLn4U3tuxcME/edit?usp=sharing).
-* We went over many code examples in class, and I have added additional ones. [Week 7 Class Examples are here.](https://github.com/rlieberman/CG214-2017/tree/master/Week07-BoxModel)
+* We went over many code examples in class. [Week 7 Class Examples are here.](https://github.com/rlieberman/CG214-2017/tree/master/Week07-BoxModel)
+* Please see the following reminder slides:
+  * [HOW TO: Upload to Github Pages](https://docs.google.com/a/fitnyc.edu/presentation/d/1JBu57oSfLirL4wVzOmvi0Lv8yiSxpfXQJ1REpjJGFs8/edit?usp=sharing)
+  * [HOW TO: Download Class Examples from Github](https://docs.google.com/a/fitnyc.edu/presentation/d/1MLBE37leprl27RtwVyM0zg8w_Wen_73L2kr89E6Mt5g/edit?usp=sharing)
 
 <h3>Links & References from this week</h3>
 
