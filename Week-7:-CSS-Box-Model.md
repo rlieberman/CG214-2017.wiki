@@ -30,6 +30,6 @@
 
 1. Finish your midterm. If you’ve written your HTML, you should be at the point of adding CSS to style your page, finalizing visuals and layout, and uploading to Github.
 
-2. Make sure you bring your Github pages link with you or else bring a USB drive with your homework on it.
+2. Make sure you bring your Github pages link with you or else bring a USB drive with your project on it.
 
-3. Prepare any notes or talking points you want to have or the presentation.
+3. Prepare any notes or talking points you want to have or the presentation. Come on time. I'll be assigning presentation order randomly.
