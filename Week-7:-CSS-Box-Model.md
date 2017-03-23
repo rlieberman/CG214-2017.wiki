@@ -2,14 +2,18 @@
 
 <h3>Topics Covered</h3>
 
-* CSS Color
-* Design Topic: Typography
-* CSS Text & Fonts
-   * Text Properties
-   * Custom Fonts
-   * Hover States
-* More on Selectors: Classes and IDs
-* Homework Assignment & Midterm Rubric
+*  Introducing the CSS Box Model
+*  CSS Boxes: Styling Size with Width / Height
+   *  Width / Height
+   *  Block and Inline Elements
+*  CSS Boxes: Styling with Border, Margin and Padding
+   *  Border, Margin and Padding
+   *  The box-sizing property
+*  CSS Boxes: Styling with backgrounds and border-radius
+*  Intro to Positioning
+   *  Two-column layouts
+   *  Centering things
+*  Midterm Rubric and Presentation Guidelines
 
 
 
