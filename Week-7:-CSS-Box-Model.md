@@ -15,9 +15,8 @@
 
 <h3>Week 7 Slides & Examples</h3>
 
-* [Week 6 slides are here](https://docs.google.com/presentation/d/10J5_a7ylgNg-XxLZEn9ALxFZTldwEvAtWgDHclkZw3g/edit?usp=sharing).
-* We went over many code examples in class, and I have added additional ones. Please see the examples below.
-   * [Week 7 Class Examples](https://github.com/rlieberman/CG214-2017/tree/master/Week07-BoxModel)
+* [Week 7 slides are here](https://docs.google.com/a/fitnyc.edu/presentation/d/1dQUZncDhGY6_L1f8Y8-hOdECkeyyRxbnLn4U3tuxcME/edit?usp=sharing).
+* We went over many code examples in class, and I have added additional ones. [Week 7 Class Examples are here.](https://github.com/rlieberman/CG214-2017/tree/master/Week07-BoxModel)
 
 <h3>Links & References from this week</h3>
 
