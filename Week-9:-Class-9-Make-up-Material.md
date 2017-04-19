@@ -9,8 +9,19 @@
 
 # Make-up Material and Homework Assignment
 
-1. Finish your midterm. If you’ve written your HTML, you should be at the point of adding CSS to style your page, finalizing visuals and layout, and uploading to Github.
+1. Go through the Learn CSS Layout tutorial on this website.
 
-2. Make sure you bring your Github pages link with you or else bring a USB drive with your project on it.
+2. Watch Lynda CSS Essential Training Chapter 2 called “Layouts”
 
-3. Prepare any notes or talking points you want to have or the presentation. Come on time. I'll be assigning presentation order randomly.
+3. Watch Lynda CSS Page Layouts Chapter 4 called “Positioning Elements”
+
+4. Instagram Assignment: You’re going to recreate the Instagram page (attached here as a screenshot) over the next 3 weeks (due April 27). All the images you need to use are attached here, along with a screenshot of the final thing you need to create. 
+
+*  Your job for this week is to write the HTML for this page, putting all the content there. Get the overall structure prepared for styling.
+*  After the break you’ll work on finishing the styling and grid layout. 
+*  Note: you will be responsible only for creating the main page, not any of the pop up boxes when you click. 
+*  This assignment will be due April 27 (in three weeks). 
+
+5. [OPTIONAL] Read Chapter 15 of Duckett’s HTML / CSS.
+
+6. [OPTIONAL] Read Mozilla documentation on Positioning.
