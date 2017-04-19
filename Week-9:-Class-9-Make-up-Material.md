@@ -17,6 +17,8 @@
 
 4. Instagram Assignment: You’re going to recreate the Instagram page (attached here as a screenshot) over the next 3 weeks (due April 27). All the images you need to use are attached here, along with a screenshot of the final thing you need to create. 
 
-5. [OPTIONAL] Read Chapter 15 of Duckett’s HTML / CSS.
+  *  Your job for this week is to write the HTML for this page, putting all the content there. Get the overall structure prepared for styling.
+  *  After the break you’ll work on finishing the styling and grid layout. 
+  *  Note: you will be responsible only for creating the main page, not any of the pop up boxes when you click. 
+  *  This assignment will be due April 27 (in three weeks). 
 
-6. [OPTIONAL] Read Mozilla documentation on Positioning.
