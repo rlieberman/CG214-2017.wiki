@@ -15,7 +15,7 @@
 
 3. Watch [Lynda CSS Page Layouts](https://www.lynda.com/Web-Interactive-CSS-training/CSS-Page-Layouts/86003-2.html) Chapter 4 called “Positioning Elements”
 
-4. Instagram Assignment: You’re going to recreate [this Instagram page] (https://www.dropbox.com/s/d07lqurjdv5cvdp/InstagramPage.png?dl=0) over the next 3 weeks (due April 27). [All the images and assets you need to use are attached in this folder](https://www.dropbox.com/s/hgjfi7pni0shld5/instagram-assets.zip?dl=0).
+4. Instagram Assignment: You’re going to recreate [this Instagram page](https://www.dropbox.com/s/d07lqurjdv5cvdp/InstagramPage.png?dl=0) over the next 3 weeks (due April 27). [All the images and assets you need to use are attached in this folder](https://www.dropbox.com/s/hgjfi7pni0shld5/instagram-assets.zip?dl=0).
 
   *  Your job for this week is to write the HTML for this page, putting all the content there. Get the overall structure prepared for styling.
   *  After the break you’ll work on finishing the styling and grid layout. 
