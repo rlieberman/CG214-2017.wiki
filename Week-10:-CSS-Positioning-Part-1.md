@@ -27,4 +27,9 @@
   *  Note: this is just that page, not any of the pop up boxes when you click.
   *  This assignment will be due May 4 (in two weeks). Feel free to email progress next week, though it is not required.
 
-2. 
+2. If you haven’t yet, review the following material on positioning:
+  *  Read Chapter 15 of Duckett’s HTML / CSS.
+  *  Go through the [Learn CSS Layout tutorial on this website](http://learnlayout.com/).
+  *  Read [Mozilla documentation on Positioning](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Introduction).
+  *  Watch Lynda CSS Essential Training Chapter 2 called “Layouts”
+  *  Watch Lynda CSS Page Layouts Chapter 4 called “Positioning Elements”
