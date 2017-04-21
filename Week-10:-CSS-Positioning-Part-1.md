@@ -22,10 +22,9 @@
 
 # Homework Assignment
 
-1. **Work on your midterm assignment, which is due and must be presented on March 30 in class.** No need to post your homework for this week.
-   *  If you haven’t come up with a concept yet, please email me one so I can approve it and provide comments and guidance on what you want to make. It’s also a good idea to make a sketch before you begin coding.
-   *  A good place to be this week is to gather all your content, write your HTML and begin implementing colors and fonts in your CSS using what we learned this week.
-   *  CSS Layout (next week’s topic) is more challenging, so leave time for that.
+1. **Finish your Instagram Assignment: You’re going to recreate the Instagram page, shown on the next slide, in the next two weeks.**
+  *  This week will be about adding content and writing your HTML, and beginning your styling and grid layout using what we learned last class about positioning.
+  *  Note: this is just that page, not any of the pop up boxes when you click.
+  *  This assignment will be due May 4 (in two weeks). Feel free to email progress next week, though it is not required.
 
-
-2.  Watch [Chapters 5 of CSS Core Concepts](https://www.lynda.com/Web-Interactive-CSS-tutorials/CSS-Core-Concepts/80435-2.html?srchtrk=index%3a9%0alinktypeid%3a2%0aq%3acss%0apage%3a1%0as%3arelevance%0asa%3atrue%0aproducttypeid%3a2) on Lynda.com AND read Chapter 13 (Boxes) of the John Duckett book.
+2. 
