@@ -29,11 +29,11 @@ The form of your site should emerge from the content and it must be thoughtful a
 Note: a lot of these websites use Javascript or advanced techniques but look at them for visual and interaction reference. I can help you make sure the scale of your project is appropriate and achievable.
 
 * [Robby Leonardi Interactive Resume](http://www.rleonardi.com/interactive-resume/)
-* Making of Robby Leonardi’s Resume (https://thefwa.com/article/the-making-of-robby-leonardi-s-interactive-resume)
-* CSS Awards (https://www.cssawards.net/)
-* Awwwards Creative Web Portfolios (https://www.awwwards.com/creative-web-portfolios.html)
-* Semplice Labs showcase (http://www.semplicelabs.com/showcase)
-* https://www.siteinspire.com/websites?categories=19
+* [Making of Robby Leonardi’s Resume](https://thefwa.com/article/the-making-of-robby-leonardi-s-interactive-resume)
+* [CSS Awards](https://www.cssawards.net/)
+* [Awwwards Creative Web Portfolios](https://www.awwwards.com/creative-web-portfolios.html)
+* [Semplice Labs showcase](http://www.semplicelabs.com/showcase)
+* [Siteinspire Portfolio Gallery](https://www.siteinspire.com/websites?categories=19)
 * [Raf Simons](http://rafsimons.com/)
 * [HAWRAF](http://www.hawraf.com/)
 * [Dribbble](dribbble.com) and [Designspiration](designspiration.net) for design inspiration
