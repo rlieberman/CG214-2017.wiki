@@ -6,6 +6,7 @@ The form of your site should emerge from the content and it must be thoughtful a
 
 
 <h3>The project must:</h3>
+
 * Have a fixed or liquid layout that's been considered and well implemented 
 * Utilize extensive media elements 
 * Contain a degree of button/link transitions and/or CSS animation 
