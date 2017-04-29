@@ -6,3 +6,10 @@ The form of your site should emerge from the content and it must be thoughtful a
 
 
 <h3>The project must:</h3>
+* Have a fixed or liquid layout that's been considered and well implemented 
+* Utilize extensive media elements 
+* Contain a degree of button/link transitions and/or CSS animation 
+* Have a well-thought out and cohesive visual design, using color, external fonts, icons and images 
+* Note: If you did this assignment for the midterm you must meet with me to discuss how you will take yours to the next level technically and conceptually 
+
+<h3>Technical requirements:</h3>
