@@ -23,7 +23,7 @@
 
 # Homework Assignment
 
-**1. Finish your Instagram Assignment (due May 4, next week)**
+1. Finish your Instagram Assignment (due May 4, next week)
     *  Finish your styling for your Instagram page by next week
     *  Note: this is just that page, not any of the pop up boxes when you click
     *  Email me a link to your assignment on Github or Github pages by 6pm Wednesday
