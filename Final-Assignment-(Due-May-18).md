@@ -5,3 +5,4 @@ You can make a website about your creative project or a hobby that you really lo
 The form of your site should emerge from the content and it must be thoughtful and well designed. This means creating something more than a straightforward portfolio page layout. Think of it as something that you’d show to potential employers or a gallery interested in your work to show off your work and your personality.
 
 
+<h3>The project must:</h3>
