@@ -2,21 +2,22 @@
 
 <h3>Topics Covered</h3>
 
-* Box Model Review
-  *  Display property
-  *  Border, margin, padding
-  *  Box-sizing property
-* Intro to Positioning
-  *  The 'position' property
-  *  Using 'float'
-* Instagram Assignment
+* Layout Overview
+   * Position, float, display
+* Review: Positioning
+* Float and clear
+* Display property
+* Grids
+   * A note on Fixed Width vs Liquid Layout
+   * Making a grid with display: inline-block
+   * Making a grid with 960gs
 
 
 
-<h3>Week 10 Slides & Examples</h3>
+<h3>Week 11 Slides & Examples</h3>
 
-* [Week 10 slides are here](https://docs.google.com/a/fitnyc.edu/presentation/d/105CcmT-acjZBRAa35guBNsW6W7XQcovAhhY3IcS63yU/edit?usp=sharing).
-* Code examples for Week 10 are available on the main site [in the following folder](https://github.com/rlieberman/CG214-2017/tree/master/Week08-PositioningPart1)
+* [Week 11 slides are here](https://docs.google.com/a/fitnyc.edu/presentation/d/1DvyqNcbRr8CaLFieQkOvxx7RUa_aRjCARdE_HfIHVbU/edit?usp=sharing).
+* Code examples for Week 11 are available on the main site [in the following folder](https://github.com/rlieberman/CG214-2017/tree/master/Week11-LayoutPart2)
 
 
 
