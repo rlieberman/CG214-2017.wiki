@@ -34,6 +34,6 @@ Note: a lot of these websites use Javascript or advanced techniques but look at 
 * Awwwards Creative Web Portfolios (https://www.awwwards.com/creative-web-portfolios.html)
 * Semplice Labs showcase (http://www.semplicelabs.com/showcase)
 * https://www.siteinspire.com/websites?categories=19
-* raf simons (http://rafsimons.com/)
-* HAWRAF (http://www.hawraf.com/)
+* [Raf Simons](http://rafsimons.com/)
+* [HAWRAF](http://www.hawraf.com/)
 * [Dribbble](dribbble.com) and [Designspiration](designspiration.net) for design inspiration
