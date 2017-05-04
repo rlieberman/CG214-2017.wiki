@@ -21,4 +21,30 @@ Your website should come from either [The Webby Awards](http://webbyawards.com/w
 
 <h3>Amazing website references from presentations!</h3>
 
-* 
+* https://paperplanes.world/
+* http://www.thehybridforest.com/
+* http://jacquemus.com/
+* http://www.nationalgeographic.com/climate-change/special-issue/
+* http://digital.bodleian.ox.ac.uk/
+* http://www.landofthemagicflute.com/
+* http://rafsimons.com/fall17 
+* http://falter.wild.plus/#en
+* http://www.banban.io
+* http://www.floridamilk.com/
+* http://exhibitions.guggenheim.org/storylines/
+* http://www.refinery29.com/syrian-refugees/
+* https://momofuku.com/
+* https://www.google.com/maps/about/behind-the-scenes/streetview/treks/yosemite/
+* http://www.legworkstudio.com/interactive/reel
+* https://frightgeist.withgoogle.com/
+* http://rainforest.arkivert.no/#kart
+* http://www.travelandleisure.com
+* http://www.nationalgeographic.com/magazine/2016/05/yellowstone-national-parks-bears-video/
+* http://counterclimate.converse.com/
+* http://www.dada-data.net/en/
+* http://www.sbs.com.au/theboat/
+* https://www.techwillsaveus.com/
+* http://www.vanityfair.com/
+* https://insideabbeyroad.withgoogle.com/en
+* http://www.comme-des-garcons.com/
+* http://www.rleonardi.com/interactive-resume/
