@@ -19,7 +19,7 @@ Your website should come from either [The Webby Awards](http://webbyawards.com/w
 <br/>
 [Section 103 (11AM) Signup](https://docs.google.com/document/d/1m0cBL3qo8T-eHIgWGAqj1d4NLrstgkjna0His9tA7QA/edit?usp=sharing)
 
-<h3>Amazing website references from presentations!</h3>
+<h3>Website references rom past presentations</h3>
 
 * https://paperplanes.world/
 * http://www.thehybridforest.com/
